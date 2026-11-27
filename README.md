@@ -1,2 +1,2 @@
 # Ecommerce-Analytics-Project
-E-commerce analytics with MySQL, Excel, Power BI &amp; Tableau: KPIs on orders, delivery time, payments, reviews, product sales and revenue.
+End-to-end Olist e-commerce analysis with MySQL, Python, Excel, Power BI & Tableau: KPIs on orders, delivery time, payments, reviews, sales and revenue.
